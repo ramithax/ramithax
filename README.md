@@ -27,7 +27,7 @@
   <img src="https://skillicons.dev/icons?i=next,js,ts,html,css,java,python,react,nodejs,express,mongodb,mysql,postgres,firebase,flask,prisma,spring,tailwind,tensorflow,pandas,numpy" />
 </p>
 
-### 📊 GitHub Stats:
+### 📊 GitHub Stats
 ![](https://github-readme-stats.vercel.app/api?username=ramithax&theme=dark&hide_border=false&include_all_commits=true&cache_seconds=86400)
 
 ![](https://streak-stats.demolab.com/?user=ramithax&theme=dark&hide_border=false)
