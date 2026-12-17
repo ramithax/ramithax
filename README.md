@@ -9,7 +9,7 @@
 <p>Better than yesterday</p>
 <p><strong>● Building and sharing work in public</strong></p>
 <p><sub>Based in Gampola</sub></p>
-<p><a href="https://github.com/ramithax">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/ramitha-manilka-a91324396">Website</a></p>
+<p><a href="https://github.com/ramithax">GitHub</a> &nbsp;·&nbsp; <a href="https://ramithax.github.io/Portfolio/">Website</a></p>
 </td>
 <td width="36%" valign="middle" align="center">
 <img src="https://avatars.githubusercontent.com/u/249288693?u=d2b080b88bfce4b221bb3238e51c716f34245072&amp;v=4" width="180" alt="Ramitha_Manilka_Bandara GitHub avatar" />
@@ -22,7 +22,7 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · JavaScript · Jupyter Notebook · Python</p></td>
+<td width="33%" valign="top"><h3>Role fit</h3><p>AIML engineer or full-stack developer · JavaScript · Jupyter Notebook · Python</p></td>
 <td width="33%" valign="top"><h3>Public proof</h3><p>22 repositories · 2 stars</p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>488 contributions · 162 active days</p></td>
 </tr>
